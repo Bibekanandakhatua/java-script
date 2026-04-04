@@ -181,39 +181,151 @@
 // }
 // console.log(squarenum(3));
 
-const name = "bibek";
-const age = 23;
-const course = "CSE";
-const isEnrolled = true;
+// const name = "bibek";
+// const age = 23;
+// const course = "CSE";
+// const isEnrolled = true;
 
-function printStudentDetails() {
-  console.log("Name: " + name);
-  console.log("Age: " + age);
-  console.log("Course: " + course);
-  console.log("Status: " + (isEnrolled ? "Enrolled" : "Not Enrolled"));
-}
+// function printStudentDetails() {
+//   console.log("Name: " + name);
+//   console.log("Age: " + age);
+//   console.log("Course: " + course);
+//   console.log("Status: " + (isEnrolled ? "Enrolled" : "Not Enrolled"));
+// }
 
-printStudentDetails();
+// printStudentDetails();
 
 
-// Take two numbers
-let num1 = 20;
-let num2 = 6;
+// // Take two numbers
+// let num1 = 20;
+// let num2 = 6;
 
-// Arithmetic operations
-console.log("Sum: " + (num1 + num2));
-console.log("Difference: " + (num1 - num2));
-console.log("Product: " + (num1 * num2));
-console.log("Remainder: " + (num1 % num2));
+// // Arithmetic operations
+// console.log("Sum: " + (num1 + num2));
+// console.log("Difference: " + (num1 - num2));
+// console.log("Product: " + (num1 * num2));
+// console.log("Remainder: " + (num1 % num2));
 
-// Comparison
-if (num1 > num2) {
-  console.log("First number is greater than second");
-} else {
-  console.log("First number is not greater than second");
-}
+// // Comparison
+// if (num1 > num2) {
+//   console.log("First number is greater than second");
+// } else {
+//   console.log("First number is not greater than second");
+// }
 
-// Ternary operator for pass/fail
-let score = 65;
+// // Ternary operator for pass/fail
+// let score = 65;
 
-console.log(score >= 50 ? "Pass" : "Fail");
+// console.log(score >= 50 ? "Pass" : "Fail");
+
+// if("null"){
+//   console.log("bibek");
+// }
+
+// while(1){
+//   console.log('*')
+// }
+
+// i=0
+// while(i=4){
+//   console.log('*');
+// }
+
+// let ch=['abc',2002,'c'];
+// for(let b in ch){
+//   console.log(ch[b]);
+// }
+// let arr=['abc',2002,'c'];
+// // ch[2];
+// console.log(arr.push("e"));
+
+// let ch = ['abc', 2002, 'c'];
+// // ch[2];
+// // console.log(ch.shift("t"));
+// ch.unshift(0);
+// console.log(ch);
+// let arr = ['abc', 2002, 'c'];
+// arr.includes("b");
+// console.log(arr.includes('abc'));
+// let arr = [1, 2, 3, 4, 5, 6];
+
+// let newarr = arr.slice(1,2);
+
+// console.log(newarr);
+
+// let arr = [1, 2, 3, 4, 5, 6];
+
+// let newarr = arr.splice(1,4,88);
+
+// console.log(newarr);
+// console.log(arr);
+
+// let arr1 = [1, 2, 3, 4, 5, 6];
+// let arr2 = [11,33,44,55];
+// // let arr3=arr1 + arr2;
+// let arr3=arr1.concat(arr2)
+// console.log(arr3);
+// let arr=['h','i','i'];
+
+// console.log(arr.join(''));
+// let arr= [1, 2, 3, 4, 5, 6];
+// Map();
+// let arr = [1, 2, 3, 4];
+// let result = arr.map(function(x) {
+//     return x * 2;
+// });
+// console.log(result);
+
+// const c1 = [
+//   { name: '1', age: 22 },
+//   { name: '2', age: 88 }
+// ];
+
+// let names = c1.map(nam => nam.age);
+
+// console.log(names);
+
+// let nums=[1,2,3,4,6];
+// // let even=nums.filter(i=>i%2==0);
+// // console.log(even);
+// let greater=nums.filter(i=>i>10);
+// console.log(greater);
+// let logs = [{ name: 'bibek', isactive: true },
+// { name: 'khatua', isactive: false }
+// ];
+// let activep = logs.filter(u => u.isactive);
+// console.log(activep);
+// let nums = ['apple','aeroplane','bus','cat','ball'];
+// let result = nums.filter(U =>U.startsWith('b'));
+// console.log(result);
+
+// let nums = ['apple','aeroplane','bus','cat','ball'];
+// let result = nums.filter(U =>U.endsWith('t'));
+// console.log(result);
+
+// let arr = [1, 2, 3, 4];
+
+// let sum = arr.reduce((acc, curr) => acc + curr, 6);
+
+// console.log(sum);
+
+// let fruits = ['apple', 'banana', 'apple'];
+
+// let count = fruits.reduce((acc, curr) => {
+//   acc[curr] = (acc[curr] || 0) + 1;
+//   return acc;
+// }, {});
+// console.log(count);
+// let arr = [ [1,2] , [3,4] ,[4,5]];
+// let flat = arr.reduce((acc,curr)=>acc.concat(curr),[]);
+// console.log(flat);
+
+// let num=[1,3,7];
+// console.log(num.some(n=>n %2 == 0));
+
+
+let num=[2,6,4];
+
+console.log(num.every(n=>n %2 == 0));
+
+// Array.every((Element) => condition);
